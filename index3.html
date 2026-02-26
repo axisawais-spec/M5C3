@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+    <title>Document</title>
+</head>
+<body>
+    <h2>
+        javascript callback
+    </h2>
+    <p>
+        do a calculation and then display the result
+    </p>
+    <p id="result">
+
+    </p>
+    <script>
+function display(value){
+    document.getElementById("result").innerHTML=value
+}
+function mycalculator(number1,number2,mycallback){
+    var sum=number1+number2
+    mycallback(sum)
+}
+mycalculator(5,5,display)
+    </script>
+</body>
+</html>

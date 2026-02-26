@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+    <title>Document</title>
+</head>
+<body>
+    <h2>
+        javascript async await
+    </h2>
+    <h1 id="result">
+
+    </h1>
+    <script>
+        async function add(a,b){
+            let response=await a+b
+            display(response)
+        }
+        function display(result){
+            document.getElementById("result").innerHTML=result
+        }
+        add(5,10)
+    </script>
+</body>
+</html>
